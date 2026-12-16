@@ -1,7 +1,37 @@
 {
+  "AbdeMohlbi": {
+    "merged_prs": 1,
+    "issues": 0,
+    "reviews": 0,
+    "total": 1
+  },
+  "Akhrameev": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
+  "Awaisdev01": {
+    "merged_prs": 2,
+    "issues": 0,
+    "reviews": 0,
+    "total": 2
+  },
+  "AyatAliev": {
+    "merged_prs": 1,
+    "issues": 0,
+    "reviews": 0,
+    "total": 1
+  },
   "EtzBetz": {
     "merged_prs": 0,
     "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
+  "Heesu-Lee": {
+    "merged_prs": 1,
+    "issues": 0,
     "reviews": 0,
     "total": 1
   },
@@ -17,11 +47,17 @@
     "reviews": 0,
     "total": 2
   },
-  "LouiseHsu": {
-    "merged_prs": 1,
+  "LongCatIsLooong": {
+    "merged_prs": 0,
     "issues": 0,
-    "reviews": 0,
-    "total": 1
+    "reviews": 3,
+    "total": 3
+  },
+  "LouiseHsu": {
+    "merged_prs": 3,
+    "issues": 0,
+    "reviews": 2,
+    "total": 5
   },
   "LvJson": {
     "merged_prs": 0,
@@ -29,23 +65,41 @@
     "reviews": 0,
     "total": 1
   },
+  "MAkcanca": {
+    "merged_prs": 1,
+    "issues": 0,
+    "reviews": 0,
+    "total": 1
+  },
   "Mairramer": {
     "merged_prs": 1,
     "issues": 3,
+    "reviews": 2,
+    "total": 6
+  },
+  "OrangeUtang": {
+    "merged_prs": 0,
+    "issues": 1,
     "reviews": 0,
-    "total": 4
+    "total": 1
   },
   "Piinks": {
     "merged_prs": 1,
     "issues": 8,
-    "reviews": 12,
-    "total": 21
+    "reviews": 20,
+    "total": 29
   },
   "QuncCccccc": {
-    "merged_prs": 3,
+    "merged_prs": 4,
     "issues": 0,
     "reviews": 2,
-    "total": 5
+    "total": 6
+  },
+  "Renzo-Olivares": {
+    "merged_prs": 0,
+    "issues": 0,
+    "reviews": 1,
+    "total": 1
   },
   "RickyvdBerg": {
     "merged_prs": 0,
@@ -54,9 +108,27 @@
     "total": 2
   },
   "Rusino": {
-    "merged_prs": 0,
+    "merged_prs": 2,
     "issues": 0,
     "reviews": 1,
+    "total": 3
+  },
+  "SimaoFelgueiras": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
+  "StanleyCocos": {
+    "merged_prs": 1,
+    "issues": 0,
+    "reviews": 0,
+    "total": 1
+  },
+  "Ultranmus": {
+    "merged_prs": 1,
+    "issues": 0,
+    "reviews": 0,
     "total": 1
   },
   "ValentinVignal": {
@@ -71,6 +143,12 @@
     "reviews": 0,
     "total": 1
   },
+  "Wreos": {
+    "merged_prs": 1,
+    "issues": 0,
+    "reviews": 0,
+    "total": 1
+  },
   "aa563011992": {
     "merged_prs": 0,
     "issues": 1,
@@ -80,8 +158,8 @@
   "abdallahshaban557": {
     "merged_prs": 0,
     "issues": 0,
-    "reviews": 1,
-    "total": 1
+    "reviews": 3,
+    "total": 3
   },
   "aljrico": {
     "merged_prs": 0,
@@ -92,32 +170,44 @@
   "andogq": {
     "merged_prs": 0,
     "issues": 0,
-    "reviews": 1,
-    "total": 1
+    "reviews": 5,
+    "total": 5
   },
   "andywolff": {
-    "merged_prs": 0,
+    "merged_prs": 3,
     "issues": 1,
-    "reviews": 0,
-    "total": 1
+    "reviews": 2,
+    "total": 6
   },
   "b-luk": {
     "merged_prs": 0,
     "issues": 0,
-    "reviews": 1,
+    "reviews": 2,
+    "total": 2
+  },
+  "bdero": {
+    "merged_prs": 1,
+    "issues": 0,
+    "reviews": 0,
+    "total": 1
+  },
+  "benji-farquhar": {
+    "merged_prs": 1,
+    "issues": 0,
+    "reviews": 0,
     "total": 1
   },
   "bkonyi": {
-    "merged_prs": 2,
+    "merged_prs": 7,
     "issues": 1,
-    "reviews": 1,
-    "total": 4
+    "reviews": 2,
+    "total": 10
   },
   "bparrishMines": {
     "merged_prs": 0,
     "issues": 0,
-    "reviews": 2,
-    "total": 2
+    "reviews": 3,
+    "total": 3
   },
   "brianquinlan": {
     "merged_prs": 0,
@@ -126,36 +216,48 @@
     "total": 1
   },
   "camsim99": {
-    "merged_prs": 1,
-    "issues": 0,
-    "reviews": 1,
-    "total": 2
-  },
-  "cbracken": {
-    "merged_prs": 11,
-    "issues": 0,
-    "reviews": 0,
-    "total": 11
-  },
-  "chingjun": {
-    "merged_prs": 3,
-    "issues": 0,
-    "reviews": 4,
-    "total": 7
-  },
-  "chunhtai": {
     "merged_prs": 2,
     "issues": 0,
-    "reviews": 2,
-    "total": 4
+    "reviews": 1,
+    "total": 3
+  },
+  "cbracken": {
+    "merged_prs": 14,
+    "issues": 0,
+    "reviews": 5,
+    "total": 19
+  },
+  "chingjun": {
+    "merged_prs": 5,
+    "issues": 0,
+    "reviews": 7,
+    "total": 12
+  },
+  "chunhtai": {
+    "merged_prs": 3,
+    "issues": 0,
+    "reviews": 3,
+    "total": 6
   },
   "conooi": {
     "merged_prs": 0,
     "issues": 0,
-    "reviews": 2,
-    "total": 2
+    "reviews": 3,
+    "total": 3
+  },
+  "daluan217": {
+    "merged_prs": 1,
+    "issues": 0,
+    "reviews": 0,
+    "total": 1
   },
   "danielleon-cmd": {
+    "merged_prs": 1,
+    "issues": 0,
+    "reviews": 0,
+    "total": 1
+  },
+  "danxorzum": {
     "merged_prs": 1,
     "issues": 0,
     "reviews": 0,
@@ -173,17 +275,41 @@
     "reviews": 1,
     "total": 1
   },
+  "ddfreiling": {
+    "merged_prs": 1,
+    "issues": 0,
+    "reviews": 0,
+    "total": 1
+  },
+  "deakao": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
   "dfdgsdfg": {
     "merged_prs": 0,
     "issues": 2,
     "reviews": 0,
     "total": 2
   },
+  "dkbharti-glitch": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
+  "dkwingsmt": {
+    "merged_prs": 0,
+    "issues": 0,
+    "reviews": 3,
+    "total": 3
+  },
   "elliette": {
-    "merged_prs": 4,
+    "merged_prs": 6,
     "issues": 2,
     "reviews": 1,
-    "total": 7
+    "total": 9
   },
   "ericwindmill": {
     "merged_prs": 1,
@@ -191,23 +317,29 @@
     "reviews": 1,
     "total": 2
   },
-  "eyebrowsoffire": {
+  "eschmidbauer": {
     "merged_prs": 0,
     "issues": 1,
     "reviews": 0,
     "total": 1
   },
+  "eyebrowsoffire": {
+    "merged_prs": 1,
+    "issues": 1,
+    "reviews": 0,
+    "total": 2
+  },
   "gaaclarke": {
-    "merged_prs": 0,
+    "merged_prs": 1,
     "issues": 3,
-    "reviews": 1,
-    "total": 4
+    "reviews": 6,
+    "total": 10
   },
   "gmackall": {
-    "merged_prs": 0,
+    "merged_prs": 1,
     "issues": 0,
-    "reviews": 2,
-    "total": 2
+    "reviews": 3,
+    "total": 4
   },
   "goderbauer": {
     "merged_prs": 0,
@@ -221,35 +353,47 @@
     "reviews": 0,
     "total": 1
   },
-  "harryterkelsen": {
+  "hannah-hyj": {
     "merged_prs": 0,
     "issues": 0,
     "reviews": 1,
     "total": 1
   },
+  "harryterkelsen": {
+    "merged_prs": 2,
+    "issues": 0,
+    "reviews": 5,
+    "total": 7
+  },
   "helin24": {
     "merged_prs": 0,
-    "issues": 0,
-    "reviews": 1,
-    "total": 1
+    "issues": 5,
+    "reviews": 4,
+    "total": 9
   },
   "hellohuanlin": {
     "merged_prs": 0,
     "issues": 0,
-    "reviews": 12,
-    "total": 12
+    "reviews": 17,
+    "total": 17
   },
   "htrolle-epam": {
-    "merged_prs": 1,
+    "merged_prs": 2,
     "issues": 0,
+    "reviews": 0,
+    "total": 2
+  },
+  "hughesyadaddy": {
+    "merged_prs": 0,
+    "issues": 1,
     "reviews": 0,
     "total": 1
   },
   "ievdokdm": {
-    "merged_prs": 4,
-    "issues": 0,
-    "reviews": 2,
-    "total": 6
+    "merged_prs": 5,
+    "issues": 2,
+    "reviews": 5,
+    "total": 12
   },
   "itsjustkevin": {
     "merged_prs": 0,
@@ -258,10 +402,10 @@
     "total": 1
   },
   "jesskuras": {
-    "merged_prs": 0,
+    "merged_prs": 1,
     "issues": 0,
-    "reviews": 2,
-    "total": 2
+    "reviews": 3,
+    "total": 4
   },
   "jiharal": {
     "merged_prs": 0,
@@ -281,11 +425,17 @@
     "reviews": 2,
     "total": 2
   },
-  "jtmcdole": {
+  "jrwang": {
     "merged_prs": 0,
     "issues": 0,
-    "reviews": 4,
-    "total": 4
+    "reviews": 1,
+    "total": 1
+  },
+  "jtmcdole": {
+    "merged_prs": 2,
+    "issues": 1,
+    "reviews": 6,
+    "total": 9
   },
   "juan-mora-google": {
     "merged_prs": 1,
@@ -293,11 +443,17 @@
     "reviews": 0,
     "total": 1
   },
-  "jwren": {
+  "justinmc": {
     "merged_prs": 0,
     "issues": 0,
     "reviews": 1,
     "total": 1
+  },
+  "jwren": {
+    "merged_prs": 2,
+    "issues": 0,
+    "reviews": 1,
+    "total": 3
   },
   "jykim-portlogics": {
     "merged_prs": 0,
@@ -307,9 +463,9 @@
   },
   "kentnguyen99": {
     "merged_prs": 0,
-    "issues": 4,
+    "issues": 5,
     "reviews": 0,
-    "total": 4
+    "total": 5
   },
   "kenzieschmoll": {
     "merged_prs": 2,
@@ -317,11 +473,23 @@
     "reviews": 0,
     "total": 3
   },
-  "loic-sharma": {
+  "kevmoo": {
     "merged_prs": 1,
+    "issues": 6,
+    "reviews": 0,
+    "total": 7
+  },
+  "knopp": {
+    "merged_prs": 0,
     "issues": 0,
-    "reviews": 2,
-    "total": 3
+    "reviews": 1,
+    "total": 1
+  },
+  "loic-sharma": {
+    "merged_prs": 2,
+    "issues": 2,
+    "reviews": 3,
+    "total": 7
   },
   "madobe-kobo": {
     "merged_prs": 0,
@@ -338,14 +506,20 @@
   "mattkae": {
     "merged_prs": 0,
     "issues": 0,
-    "reviews": 3,
-    "total": 3
+    "reviews": 6,
+    "total": 6
+  },
+  "mboetger": {
+    "merged_prs": 0,
+    "issues": 0,
+    "reviews": 1,
+    "total": 1
   },
   "mdebbar": {
-    "merged_prs": 0,
+    "merged_prs": 2,
     "issues": 2,
-    "reviews": 2,
-    "total": 4
+    "reviews": 11,
+    "total": 15
   },
   "mjoliver": {
     "merged_prs": 0,
@@ -359,11 +533,29 @@
     "reviews": 0,
     "total": 2
   },
+  "mohinis30": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
+  "mshqlaih": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
+  "mukwenat": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
   "navaronbracke": {
     "merged_prs": 0,
     "issues": 0,
-    "reviews": 1,
-    "total": 1
+    "reviews": 3,
+    "total": 3
   },
   "parlough": {
     "merged_prs": 4,
@@ -374,26 +566,26 @@
   "paul-geoghegan": {
     "merged_prs": 0,
     "issues": 1,
-    "reviews": 0,
-    "total": 1
+    "reviews": 3,
+    "total": 4
   },
   "pjkammer": {
     "merged_prs": 0,
     "issues": 0,
-    "reviews": 1,
-    "total": 1
+    "reviews": 2,
+    "total": 2
   },
   "pq": {
-    "merged_prs": 0,
+    "merged_prs": 1,
     "issues": 1,
-    "reviews": 1,
-    "total": 2
+    "reviews": 3,
+    "total": 5
   },
   "reidbaker": {
     "merged_prs": 0,
     "issues": 0,
-    "reviews": 4,
-    "total": 4
+    "reviews": 6,
+    "total": 6
   },
   "ricardodalarme": {
     "merged_prs": 1,
@@ -402,14 +594,20 @@
     "total": 1
   },
   "robert-ancell": {
-    "merged_prs": 4,
+    "merged_prs": 8,
     "issues": 0,
     "reviews": 1,
-    "total": 5
+    "total": 9
   },
   "samithe7": {
     "merged_prs": 0,
     "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
+  "scheglov": {
+    "merged_prs": 1,
+    "issues": 0,
     "reviews": 0,
     "total": 1
   },
@@ -419,11 +617,17 @@
     "reviews": 1,
     "total": 1
   },
+  "sigurdm": {
+    "merged_prs": 1,
+    "issues": 0,
+    "reviews": 0,
+    "total": 1
+  },
   "stuartmorgan": {
     "merged_prs": 0,
     "issues": 1,
-    "reviews": 1,
-    "total": 2
+    "reviews": 2,
+    "total": 3
   },
   "syonkr": {
     "merged_prs": 0,
@@ -432,20 +636,68 @@
     "total": 1
   },
   "szakarias": {
+    "merged_prs": 2,
+    "issues": 0,
+    "reviews": 0,
+    "total": 2
+  },
+  "tarrinneal": {
+    "merged_prs": 1,
+    "issues": 0,
+    "reviews": 5,
+    "total": 6
+  },
+  "thiagotognoli": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
+  "vashworth": {
+    "merged_prs": 2,
+    "issues": 0,
+    "reviews": 0,
+    "total": 2
+  },
+  "victorsanni": {
+    "merged_prs": 1,
+    "issues": 0,
+    "reviews": 1,
+    "total": 2
+  },
+  "walley892": {
+    "merged_prs": 0,
+    "issues": 0,
+    "reviews": 1,
+    "total": 1
+  },
+  "xvrh": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
+  "yeegz": {
     "merged_prs": 1,
     "issues": 0,
     "reviews": 0,
     "total": 1
   },
-  "tarrinneal": {
+  "yexuan910812": {
+    "merged_prs": 1,
+    "issues": 2,
+    "reviews": 0,
+    "total": 3
+  },
+  "zanderso": {
     "merged_prs": 0,
     "issues": 0,
-    "reviews": 2,
-    "total": 2
+    "reviews": 1,
+    "total": 1
   },
-  "thiagotognoli": {
-    "merged_prs": 0,
-    "issues": 1,
+  "zijiehe-google-com": {
+    "merged_prs": 1,
+    "issues": 0,
     "reviews": 0,
     "total": 1
   }
