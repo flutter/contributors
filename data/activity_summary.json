@@ -1133,6 +1133,12 @@
     "reviews": 0,
     "total": 1
   },
+  "CasperVerswijvelt": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
   "CchungAvilon": {
     "merged_prs": 0,
     "issues": 2,
@@ -3229,9 +3235,9 @@
   },
   "Mairramer": {
     "merged_prs": 33,
-    "issues": 14,
+    "issues": 15,
     "reviews": 12,
-    "total": 59
+    "total": 60
   },
   "Makebay": {
     "merged_prs": 0,
@@ -6785,12 +6791,6 @@
     "reviews": 0,
     "total": 1
   },
-  "amazon-yu": {
-    "merged_prs": 0,
-    "issues": 2,
-    "reviews": 0,
-    "total": 2
-  },
   "amenti-dev": {
     "merged_prs": 0,
     "issues": 1,
@@ -7910,8 +7910,8 @@
   "bkonyi": {
     "merged_prs": 363,
     "issues": 77,
-    "reviews": 190,
-    "total": 630
+    "reviews": 191,
+    "total": 631
   },
   "bksubhuti": {
     "merged_prs": 0,
@@ -7985,6 +7985,12 @@
     "reviews": 0,
     "total": 1
   },
+  "bolobanstudio-sudo": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
   "bommaravenimaneesh-prog": {
     "merged_prs": 0,
     "issues": 1,
@@ -7996,6 +8002,12 @@
     "issues": 2,
     "reviews": 0,
     "total": 2
+  },
+  "bordeux": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
   },
   "borzos6": {
     "merged_prs": 0,
@@ -8316,10 +8328,10 @@
     "total": 1
   },
   "cbracken": {
-    "merged_prs": 169,
+    "merged_prs": 170,
     "issues": 28,
     "reviews": 87,
-    "total": 284
+    "total": 285
   },
   "cdavis-code": {
     "merged_prs": 0,
@@ -8436,10 +8448,10 @@
     "total": 1
   },
   "chingjun": {
-    "merged_prs": 75,
+    "merged_prs": 77,
     "issues": 5,
     "reviews": 212,
-    "total": 292
+    "total": 294
   },
   "chinmaygarde": {
     "merged_prs": 5,
@@ -9124,6 +9136,12 @@
     "issues": 17,
     "reviews": 0,
     "total": 35
+  },
+  "dbrehmer84": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
   },
   "dbsxdbsx": {
     "merged_prs": 0,
@@ -10394,8 +10412,8 @@
   "flar": {
     "merged_prs": 1,
     "issues": 10,
-    "reviews": 29,
-    "total": 40
+    "reviews": 30,
+    "total": 41
   },
   "fleischsalod": {
     "merged_prs": 0,
@@ -10856,8 +10874,8 @@
   "gmackall": {
     "merged_prs": 98,
     "issues": 21,
-    "reviews": 270,
-    "total": 389
+    "reviews": 271,
+    "total": 390
   },
   "gnezdin": {
     "merged_prs": 0,
@@ -11384,8 +11402,8 @@
   "hellohuanlin": {
     "merged_prs": 21,
     "issues": 46,
-    "reviews": 143,
-    "total": 210
+    "reviews": 144,
+    "total": 211
   },
   "helomri": {
     "merged_prs": 0,
@@ -12029,6 +12047,12 @@
     "reviews": 0,
     "total": 1
   },
+  "iska9der": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
   "ismayilkarimli": {
     "merged_prs": 1,
     "issues": 0,
@@ -12324,6 +12348,12 @@
     "total": 2
   },
   "jeanherfs": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
+  "jednorojednoro-stack": {
     "merged_prs": 0,
     "issues": 1,
     "reviews": 0,
@@ -12798,10 +12828,10 @@
     "total": 2
   },
   "jtmcdole": {
-    "merged_prs": 73,
+    "merged_prs": 74,
     "issues": 51,
     "reviews": 194,
-    "total": 318
+    "total": 319
   },
   "juan-campuzano": {
     "merged_prs": 0,
@@ -13031,6 +13061,12 @@
     "reviews": 0,
     "total": 1
   },
+  "kartikey321": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
   "kaungpyaehein": {
     "merged_prs": 1,
     "issues": 0,
@@ -13166,8 +13202,8 @@
   "kevmoo": {
     "merged_prs": 120,
     "issues": 63,
-    "reviews": 17,
-    "total": 200
+    "reviews": 18,
+    "total": 201
   },
   "kevsjh": {
     "merged_prs": 0,
@@ -13928,8 +13964,8 @@
   "loic-sharma": {
     "merged_prs": 13,
     "issues": 34,
-    "reviews": 130,
-    "total": 177
+    "reviews": 131,
+    "total": 178
   },
   "lologarithm": {
     "merged_prs": 0,
@@ -14393,6 +14429,12 @@
     "reviews": 0,
     "total": 4
   },
+  "marwenbk": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
   "marwfair": {
     "merged_prs": 0,
     "issues": 1,
@@ -14598,10 +14640,10 @@
     "total": 5
   },
   "mdebbar": {
-    "merged_prs": 65,
+    "merged_prs": 66,
     "issues": 19,
     "reviews": 207,
-    "total": 291
+    "total": 292
   },
   "mdhaleem649082-create": {
     "merged_prs": 0,
@@ -14836,6 +14878,12 @@
     "issues": 2,
     "reviews": 0,
     "total": 2
+  },
+  "mindsetpro6-cmd": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
   },
   "mineshp-mecha": {
     "merged_prs": 0,
