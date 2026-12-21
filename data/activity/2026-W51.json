@@ -1,4 +1,10 @@
 {
+  "18thletter": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
   "AbdeMohlbi": {
     "merged_prs": 5,
     "issues": 0,
@@ -46,6 +52,12 @@
     "issues": 2,
     "reviews": 0,
     "total": 2
+  },
+  "Cee-Ry": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
   },
   "ChandraChaan": {
     "merged_prs": 1,
@@ -197,6 +209,12 @@
     "reviews": 0,
     "total": 1
   },
+  "ShareWinter": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
   "SimaoFelgueiras": {
     "merged_prs": 0,
     "issues": 1,
@@ -263,6 +281,12 @@
     "reviews": 3,
     "total": 3
   },
+  "aelr": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
   "ahmedsameha1": {
     "merged_prs": 1,
     "issues": 0,
@@ -299,6 +323,12 @@
     "reviews": 0,
     "total": 1
   },
+  "anupks5942": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
   "athomas": {
     "merged_prs": 5,
     "issues": 0,
@@ -324,10 +354,10 @@
     "total": 1
   },
   "bkonyi": {
-    "merged_prs": 13,
+    "merged_prs": 14,
     "issues": 6,
     "reviews": 14,
-    "total": 33
+    "total": 34
   },
   "bolobanstudio-sudo": {
     "merged_prs": 0,
@@ -374,8 +404,8 @@
   "chingjun": {
     "merged_prs": 24,
     "issues": 1,
-    "reviews": 20,
-    "total": 45
+    "reviews": 21,
+    "total": 46
   },
   "chunhtai": {
     "merged_prs": 4,
@@ -761,11 +791,17 @@
     "reviews": 0,
     "total": 1
   },
+  "lockieRichter": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
   "loic-sharma": {
     "merged_prs": 2,
-    "issues": 10,
+    "issues": 11,
     "reviews": 12,
-    "total": 24
+    "total": 25
   },
   "madobe-kobo": {
     "merged_prs": 0,
@@ -823,9 +859,9 @@
   },
   "mdebbar": {
     "merged_prs": 4,
-    "issues": 3,
+    "issues": 5,
     "reviews": 11,
-    "total": 18
+    "total": 20
   },
   "mindsetpro6-cmd": {
     "merged_prs": 0,
@@ -905,6 +941,18 @@
     "reviews": 0,
     "total": 3
   },
+  "nogringo": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
+  "nomobuilds": {
+    "merged_prs": 0,
+    "issues": 10,
+    "reviews": 0,
+    "total": 10
+  },
   "npankov": {
     "merged_prs": 1,
     "issues": 0,
@@ -941,6 +989,12 @@
     "reviews": 3,
     "total": 6
   },
+  "planetmarshall": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
   "polina-c": {
     "merged_prs": 1,
     "issues": 0,
@@ -952,6 +1006,12 @@
     "issues": 4,
     "reviews": 12,
     "total": 28
+  },
+  "pro100andrey": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
   },
   "raenAnand": {
     "merged_prs": 0,
