@@ -97,9 +97,9 @@
   },
   "LahaLuhem": {
     "merged_prs": 0,
-    "issues": 3,
+    "issues": 7,
     "reviews": 0,
-    "total": 3
+    "total": 7
   },
   "LongCatIsLooong": {
     "merged_prs": 0,
@@ -141,6 +141,18 @@
     "merged_prs": 0,
     "issues": 0,
     "reviews": 1,
+    "total": 1
+  },
+  "RakanW10": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
+  "RaquelDamota357": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
     "total": 1
   },
   "Renzo-Olivares": {
@@ -197,6 +209,12 @@
     "reviews": 1,
     "total": 1
   },
+  "aam": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
   "abdallahshaban557": {
     "merged_prs": 1,
     "issues": 1,
@@ -208,6 +226,12 @@
     "issues": 0,
     "reviews": 0,
     "total": 2
+  },
+  "anazr9": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
   },
   "andywolff": {
     "merged_prs": 4,
@@ -329,6 +353,12 @@
     "reviews": 0,
     "total": 1
   },
+  "eseidel": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
   "fajarbesari": {
     "merged_prs": 0,
     "issues": 1,
@@ -352,6 +382,12 @@
     "issues": 1,
     "reviews": 5,
     "total": 9
+  },
+  "gemini3fois11-commits": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
   },
   "goderbauer": {
     "merged_prs": 0,
@@ -380,8 +416,8 @@
   "helin24": {
     "merged_prs": 3,
     "issues": 2,
-    "reviews": 5,
-    "total": 10
+    "reviews": 7,
+    "total": 12
   },
   "hkarmoush": {
     "merged_prs": 2,
@@ -493,9 +529,15 @@
   },
   "loic-sharma": {
     "merged_prs": 1,
+    "issues": 2,
+    "reviews": 0,
+    "total": 3
+  },
+  "lumatic2": {
+    "merged_prs": 0,
     "issues": 1,
     "reviews": 0,
-    "total": 2
+    "total": 1
   },
   "maheshrijal": {
     "merged_prs": 1,
@@ -594,10 +636,10 @@
     "total": 4
   },
   "pq": {
-    "merged_prs": 5,
+    "merged_prs": 7,
     "issues": 6,
     "reviews": 7,
-    "total": 18
+    "total": 20
   },
   "rasidi3112": {
     "merged_prs": 1,
@@ -678,6 +720,12 @@
     "total": 2
   },
   "weijuncheng1-inter": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
+  "wer-mathurin": {
     "merged_prs": 0,
     "issues": 1,
     "reviews": 0,

@@ -2941,9 +2941,9 @@
   },
   "LahaLuhem": {
     "merged_prs": 1,
-    "issues": 31,
+    "issues": 35,
     "reviews": 0,
-    "total": 32
+    "total": 36
   },
   "LailaiMaster": {
     "merged_prs": 1,
@@ -4475,6 +4475,12 @@
     "reviews": 0,
     "total": 1
   },
+  "RakanW10": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
   "Ram-Dawson": {
     "merged_prs": 3,
     "issues": 7,
@@ -4494,6 +4500,12 @@
     "total": 1
   },
   "Raphael2b3": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
+  "RaquelDamota357": {
     "merged_prs": 0,
     "issues": 1,
     "reviews": 0,
@@ -6073,9 +6085,9 @@
   },
   "aam": {
     "merged_prs": 1,
-    "issues": 0,
+    "issues": 1,
     "reviews": 4,
-    "total": 5
+    "total": 6
   },
   "aayushkedawat": {
     "merged_prs": 1,
@@ -6901,9 +6913,9 @@
   },
   "anazr9": {
     "merged_prs": 2,
-    "issues": 0,
+    "issues": 1,
     "reviews": 0,
-    "total": 2
+    "total": 3
   },
   "andeart": {
     "merged_prs": 1,
@@ -10147,9 +10159,9 @@
   },
   "eseidel": {
     "merged_prs": 0,
-    "issues": 4,
+    "issues": 5,
     "reviews": 0,
-    "total": 4
+    "total": 5
   },
   "esenmx": {
     "merged_prs": 0,
@@ -10789,9 +10801,9 @@
   },
   "gemini3fois11-commits": {
     "merged_prs": 0,
-    "issues": 1,
+    "issues": 2,
     "reviews": 0,
-    "total": 1
+    "total": 2
   },
   "generalomosco": {
     "merged_prs": 0,
@@ -11462,8 +11474,8 @@
   "helin24": {
     "merged_prs": 77,
     "issues": 77,
-    "reviews": 216,
-    "total": 370
+    "reviews": 218,
+    "total": 372
   },
   "hellohuanlin": {
     "merged_prs": 21,
@@ -14011,9 +14023,9 @@
   },
   "loic-sharma": {
     "merged_prs": 14,
-    "issues": 36,
+    "issues": 37,
     "reviews": 131,
-    "total": 181
+    "total": 182
   },
   "lologarithm": {
     "merged_prs": 0,
@@ -14102,6 +14114,12 @@
   "lukluca": {
     "merged_prs": 1,
     "issues": 0,
+    "reviews": 0,
+    "total": 1
+  },
+  "lumatic2": {
+    "merged_prs": 0,
+    "issues": 1,
     "reviews": 0,
     "total": 1
   },
@@ -16602,10 +16620,10 @@
     "total": 2
   },
   "pq": {
-    "merged_prs": 149,
+    "merged_prs": 151,
     "issues": 65,
     "reviews": 266,
-    "total": 480
+    "total": 482
   },
   "praba-karan-youcloud": {
     "merged_prs": 0,
@@ -20118,6 +20136,12 @@
     "total": 1
   },
   "wenyue": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
+  "wer-mathurin": {
     "merged_prs": 0,
     "issues": 1,
     "reviews": 0,
