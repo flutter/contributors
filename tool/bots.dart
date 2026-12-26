@@ -68,6 +68,8 @@ const Set<String> knownBots = {
   'google-ospo-team',
   'gemini-code-assist',
   'gemini-code-assist[bot]',
+  'kokoro-team',
+  'publishing-dart-dev',
 };
 
 /// Resets the dynamic robot team members cache (useful for testing).
