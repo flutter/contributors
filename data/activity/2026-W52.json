@@ -59,6 +59,12 @@
     "reviews": 0,
     "total": 1
   },
+  "CreVL": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
   "Dan-Crane": {
     "merged_prs": 0,
     "issues": 1,
@@ -97,9 +103,9 @@
   },
   "LahaLuhem": {
     "merged_prs": 0,
-    "issues": 7,
+    "issues": 9,
     "reviews": 0,
-    "total": 7
+    "total": 9
   },
   "LongCatIsLooong": {
     "merged_prs": 0,
@@ -220,6 +226,12 @@
     "issues": 1,
     "reviews": 3,
     "total": 5
+  },
+  "adamsoft7": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
   },
   "alexastrum": {
     "merged_prs": 2,
@@ -414,10 +426,10 @@
     "total": 1
   },
   "helin24": {
-    "merged_prs": 3,
+    "merged_prs": 7,
     "issues": 2,
-    "reviews": 7,
-    "total": 12
+    "reviews": 9,
+    "total": 18
   },
   "hkarmoush": {
     "merged_prs": 2,
@@ -629,6 +641,12 @@
     "reviews": 5,
     "total": 7
   },
+  "peter-norman": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
   "pjkammer": {
     "merged_prs": 0,
     "issues": 0,
@@ -636,10 +654,10 @@
     "total": 4
   },
   "pq": {
-    "merged_prs": 7,
+    "merged_prs": 9,
     "issues": 6,
-    "reviews": 7,
-    "total": 20
+    "reviews": 11,
+    "total": 26
   },
   "rasidi3112": {
     "merged_prs": 1,
@@ -732,6 +750,12 @@
     "total": 1
   },
   "yahyaabdelaziz97": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
+  "zabirovms": {
     "merged_prs": 0,
     "issues": 1,
     "reviews": 0,

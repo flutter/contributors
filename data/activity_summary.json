@@ -1337,6 +1337,12 @@
     "reviews": 0,
     "total": 5
   },
+  "CreVL": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
   "Crishaha-cute": {
     "merged_prs": 0,
     "issues": 1,
@@ -2941,9 +2947,9 @@
   },
   "LahaLuhem": {
     "merged_prs": 1,
-    "issues": 35,
+    "issues": 37,
     "reviews": 0,
-    "total": 36
+    "total": 38
   },
   "LailaiMaster": {
     "merged_prs": 1,
@@ -6258,6 +6264,12 @@
     "total": 2
   },
   "adamdama": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
+  "adamsoft7": {
     "merged_prs": 0,
     "issues": 1,
     "reviews": 0,
@@ -11472,10 +11484,10 @@
     "total": 1
   },
   "helin24": {
-    "merged_prs": 77,
+    "merged_prs": 81,
     "issues": 77,
-    "reviews": 218,
-    "total": 372
+    "reviews": 220,
+    "total": 378
   },
   "hellohuanlin": {
     "merged_prs": 21,
@@ -16433,6 +16445,12 @@
     "reviews": 0,
     "total": 1
   },
+  "peter-norman": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
   "peter14l": {
     "merged_prs": 0,
     "issues": 2,
@@ -16620,10 +16638,10 @@
     "total": 2
   },
   "pq": {
-    "merged_prs": 151,
+    "merged_prs": 153,
     "issues": 65,
-    "reviews": 266,
-    "total": 482
+    "reviews": 270,
+    "total": 488
   },
   "praba-karan-youcloud": {
     "merged_prs": 0,
@@ -20749,9 +20767,9 @@
   },
   "zabirovms": {
     "merged_prs": 0,
-    "issues": 1,
+    "issues": 2,
     "reviews": 0,
-    "total": 1
+    "total": 2
   },
   "zafnz": {
     "merged_prs": 0,
