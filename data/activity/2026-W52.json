@@ -59,6 +59,12 @@
     "reviews": 0,
     "total": 1
   },
+  "Chaosgh": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
   "CreVL": {
     "merged_prs": 0,
     "issues": 1,
@@ -103,9 +109,9 @@
   },
   "LahaLuhem": {
     "merged_prs": 0,
-    "issues": 9,
+    "issues": 11,
     "reviews": 0,
-    "total": 9
+    "total": 11
   },
   "LongCatIsLooong": {
     "merged_prs": 0,
@@ -128,6 +134,12 @@
   "MarlonJD": {
     "merged_prs": 1,
     "issues": 0,
+    "reviews": 0,
+    "total": 1
+  },
+  "MatheusPereira64": {
+    "merged_prs": 0,
+    "issues": 1,
     "reviews": 0,
     "total": 1
   },
@@ -185,6 +197,12 @@
     "reviews": 0,
     "total": 1
   },
+  "Sk8er22": {
+    "merged_prs": 0,
+    "issues": 2,
+    "reviews": 0,
+    "total": 2
+  },
   "StanleyCocos": {
     "merged_prs": 2,
     "issues": 0,
@@ -215,6 +233,12 @@
     "reviews": 1,
     "total": 1
   },
+  "Zekfad": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
   "aam": {
     "merged_prs": 0,
     "issues": 1,
@@ -241,9 +265,9 @@
   },
   "anazr9": {
     "merged_prs": 0,
-    "issues": 1,
+    "issues": 2,
     "reviews": 0,
-    "total": 1
+    "total": 2
   },
   "andywolff": {
     "merged_prs": 4,
@@ -539,6 +563,12 @@
     "reviews": 0,
     "total": 5
   },
+  "lixiaoyu888": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
   "loic-sharma": {
     "merged_prs": 1,
     "issues": 2,
@@ -603,6 +633,12 @@
     "merged_prs": 0,
     "issues": 0,
     "reviews": 1,
+    "total": 1
+  },
+  "neo1777": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
     "total": 1
   },
   "nogringo": {
