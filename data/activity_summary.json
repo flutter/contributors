@@ -241,9 +241,9 @@
   },
   "ARAtlas": {
     "merged_prs": 0,
-    "issues": 9,
+    "issues": 10,
     "reviews": 0,
-    "total": 9
+    "total": 10
   },
   "ARYAAIdevelopmentcompanion": {
     "merged_prs": 0,
@@ -2723,6 +2723,12 @@
     "reviews": 0,
     "total": 4
   },
+  "Juniorjel": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
   "JustusCipolla": {
     "merged_prs": 0,
     "issues": 1,
@@ -2869,9 +2875,9 @@
   },
   "KodeBarista": {
     "merged_prs": 0,
-    "issues": 1,
+    "issues": 2,
     "reviews": 0,
-    "total": 1
+    "total": 2
   },
   "Koei32": {
     "merged_prs": 1,
@@ -8584,6 +8590,12 @@
     "issues": 1,
     "reviews": 0,
     "total": 1
+  },
+  "claudio-rosati": {
+    "merged_prs": 0,
+    "issues": 2,
+    "reviews": 0,
+    "total": 2
   },
   "clayzx": {
     "merged_prs": 0,
@@ -16321,9 +16333,9 @@
   },
   "personalaifiloi": {
     "merged_prs": 0,
-    "issues": 1,
+    "issues": 2,
     "reviews": 0,
-    "total": 1
+    "total": 2
   },
   "petarhristov94": {
     "merged_prs": 0,
@@ -16465,9 +16477,9 @@
   },
   "planetmarshall": {
     "merged_prs": 11,
-    "issues": 7,
+    "issues": 8,
     "reviews": 0,
-    "total": 18
+    "total": 19
   },
   "playeriv65": {
     "merged_prs": 0,

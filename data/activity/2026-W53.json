@@ -7,9 +7,9 @@
   },
   "ARAtlas": {
     "merged_prs": 0,
-    "issues": 1,
+    "issues": 2,
     "reviews": 0,
-    "total": 1
+    "total": 2
   },
   "AbdeldjalilChougui": {
     "merged_prs": 1,
@@ -62,6 +62,18 @@
   "JojoAArtI": {
     "merged_prs": 1,
     "issues": 0,
+    "reviews": 0,
+    "total": 1
+  },
+  "Juniorjel": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
+  "KodeBarista": {
+    "merged_prs": 0,
+    "issues": 1,
     "reviews": 0,
     "total": 1
   },
@@ -154,6 +166,12 @@
     "issues": 0,
     "reviews": 4,
     "total": 4
+  },
+  "claudio-rosati": {
+    "merged_prs": 0,
+    "issues": 2,
+    "reviews": 0,
+    "total": 2
   },
   "cnjameswong": {
     "merged_prs": 0,
@@ -330,6 +348,12 @@
     "total": 11
   },
   "personalaifiloi": {
+    "merged_prs": 0,
+    "issues": 2,
+    "reviews": 0,
+    "total": 2
+  },
+  "planetmarshall": {
     "merged_prs": 0,
     "issues": 1,
     "reviews": 0,
