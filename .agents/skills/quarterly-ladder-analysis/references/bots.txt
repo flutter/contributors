@@ -43,3 +43,5 @@ google-admin-backup
 google-ospo-team
 gemini-code-assist
 gemini-code-assist[bot]
+kokoro-team
+publishing-dart-dev

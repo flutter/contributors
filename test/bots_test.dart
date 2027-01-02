@@ -35,6 +35,8 @@ void main() {
       expect(isBot('gemini-code-assist'), isTrue);
       expect(isBot('gemini-code-assist[bot]'), isTrue);
       expect(isBot('buildbot'), isTrue);
+      expect(isBot('kokoro-team'), isTrue);
+      expect(isBot('publishing-dart-dev'), isTrue);
     });
 
     test('identifies pattern-based bot usernames', () {
