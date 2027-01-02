@@ -241,9 +241,9 @@
   },
   "ARAtlas": {
     "merged_prs": 0,
-    "issues": 10,
+    "issues": 11,
     "reviews": 0,
-    "total": 10
+    "total": 11
   },
   "ARYAAIdevelopmentcompanion": {
     "merged_prs": 0,
@@ -530,6 +530,12 @@
   "AlexEduV": {
     "merged_prs": 1,
     "issues": 0,
+    "reviews": 0,
+    "total": 1
+  },
+  "AlexNbl27": {
+    "merged_prs": 0,
+    "issues": 1,
     "reviews": 0,
     "total": 1
   },
@@ -858,6 +864,12 @@
     "total": 2
   },
   "Avilash14": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
+  "AvinashSingh0001": {
     "merged_prs": 0,
     "issues": 1,
     "reviews": 0,
@@ -2520,6 +2532,12 @@
     "total": 1
   },
   "JLaser1987": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
+  },
+  "Jacobsjj2": {
     "merged_prs": 0,
     "issues": 1,
     "reviews": 0,
@@ -11390,8 +11408,8 @@
   "helin24": {
     "merged_prs": 83,
     "issues": 78,
-    "reviews": 226,
-    "total": 387
+    "reviews": 227,
+    "total": 388
   },
   "hellohuanlin": {
     "merged_prs": 21,
@@ -12886,6 +12904,12 @@
     "issues": 0,
     "reviews": 8,
     "total": 8
+  },
+  "jyjyjjyyjyy-ui": {
+    "merged_prs": 0,
+    "issues": 1,
+    "reviews": 0,
+    "total": 1
   },
   "jykim-portlogics": {
     "merged_prs": 0,
@@ -15805,9 +15829,9 @@
   },
   "nontravis": {
     "merged_prs": 0,
-    "issues": 1,
+    "issues": 2,
     "reviews": 0,
-    "total": 1
+    "total": 2
   },
   "noorulhadi324-jpg": {
     "merged_prs": 0,
@@ -16542,10 +16566,10 @@
     "total": 2
   },
   "pq": {
-    "merged_prs": 159,
+    "merged_prs": 160,
     "issues": 65,
-    "reviews": 273,
-    "total": 497
+    "reviews": 275,
+    "total": 500
   },
   "praba-karan-youcloud": {
     "merged_prs": 0,
@@ -19357,9 +19381,9 @@
   },
   "treeplate": {
     "merged_prs": 0,
-    "issues": 3,
+    "issues": 4,
     "reviews": 0,
-    "total": 3
+    "total": 4
   },
   "trizin": {
     "merged_prs": 2,
